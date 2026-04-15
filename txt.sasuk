@@ -1,0 +1,7 @@
+echo "# rffg" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/sasuke0004/rffg.git
+git push -u origin main
